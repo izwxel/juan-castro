@@ -4,6 +4,7 @@ import { PortfolioService } from '../services/portfolio.service';
 @Component({
   selector: 'app-testimonials',
   template: `
+    @if (items().length) {
     <section class="block" id="testimonios">
       <div class="wrap split">
         <h2>Recomendaciones</h2>
@@ -17,6 +18,7 @@ import { PortfolioService } from '../services/portfolio.service';
         </div>
       </div>
     </section>
+    }
   `,
 })
 export class Testimonials {
