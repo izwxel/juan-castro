@@ -14,6 +14,7 @@ import { PROFILE } from '../data/profile';
         <div class="actions">
           <a class="btn" href="#contacto">Hablemos</a>
           <a class="btn whatsapp" [href]="p.whatsapp" target="_blank" rel="noopener noreferrer">Escríbeme por WhatsApp</a>
+          @if (p.github) { <a class="btn ghost" [href]="p.github" target="_blank" rel="noopener noreferrer">Ver código en GitHub</a> }
           @if (p.cvUrl) { <a class="btn ghost" [href]="p.cvUrl" download>Descargar CV</a> }
         </div>
       </div>

@@ -43,7 +43,7 @@ export const PROFILE = {
   email: 'juancastro0806@gmail.com',
   phone: '+507 6472-6371',
   whatsapp: 'https://wa.me/50764726371?text=Hola%20Juan%2C%20vi%20tu%20portafolio.',
-  github: '',
+  github: 'https://github.com/izwxel/juan-castro',
   linkedin: '',
   cvUrl: '',
 };
