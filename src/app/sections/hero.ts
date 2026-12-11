@@ -6,9 +6,7 @@ import { PROFILE } from '../data/profile';
   template: `
     <section class="wrap hero" id="inicio">
       <div class="hero-copy">
-        <h1 class="name">
-          @for (w of words; track $index) { <span><span class="rise" [style.animation-delay.ms]="$index * 120">{{ w }}</span></span> }
-        </h1>
+        <h1 class="name">{{ p.name }}</h1>
         <p class="role">{{ p.title }}</p>
         <p class="pitch">{{ p.pitch }}</p>
         <div class="actions">
@@ -27,5 +25,4 @@ import { PROFILE } from '../data/profile';
 })
 export class Hero {
   protected readonly p = PROFILE;
-  protected readonly words = PROFILE.name.split(' ');
 }

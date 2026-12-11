@@ -67,9 +67,7 @@ h3 { font-size: 1.25rem; font-weight: 700; }
 .hero::before { top: 8%; right: 3%; width: clamp(260px, 35vw, 430px); aspect-ratio: 1; background: linear-gradient(145deg, rgba(218, 215, 255, .68), rgba(255, 224, 216, .54)); filter: blur(1px); }
 .hero::after { bottom: 8%; left: 12%; width: 90px; aspect-ratio: 1; background: radial-gradient(circle, rgba(255, 128, 110, .48), transparent 72%); }
 .hero-copy { position: relative; z-index: 1; min-width: 0; animation: rise-in .72s cubic-bezier(.2, .75, .25, 1) both; }
-.name { display: flex; max-width: 760px; flex-wrap: wrap; column-gap: .25em; color: var(--violet-dark); font-size: clamp(3.45rem, 8.3vw, 7.4rem); font-weight: 800; letter-spacing: -.075em; line-height: .93; }
-.name > span { display: inline-block; overflow: hidden; padding-bottom: .09em; }
-.rise { display: inline-block; background: linear-gradient(105deg, #2f286f 0%, var(--violet) 62%, #ed756d 100%); background-clip: text; -webkit-text-fill-color: transparent; animation: rise-in .76s cubic-bezier(.2, .75, .25, 1) both; }
+.name { display: block; max-width: 760px; padding-bottom: .08em; color: var(--violet-dark); background: linear-gradient(105deg, #2f286f 0%, var(--violet) 62%, #ed756d 100%); background-clip: text; -webkit-text-fill-color: transparent; font-size: clamp(3.45rem, 8.3vw, 7.4rem); font-weight: 800; letter-spacing: -.075em; line-height: .98; overflow-wrap: anywhere; }
 .role { display: inline-flex; margin: 24px 0 12px; padding: 8px 15px; align-items: center; border: 1px solid #c6eadc; border-radius: 999px; background: var(--mint); color: var(--mint-dark); font: 700 1.04rem var(--display); }
 .pitch { max-width: 59ch; margin: 0 0 30px; color: #4d5872; font-size: clamp(1.05rem, 1.7vw, 1.22rem); }
 .actions { display: flex; flex-wrap: wrap; gap: 11px; }
